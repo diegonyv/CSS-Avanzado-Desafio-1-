@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "roboto";
+}
+.main{
+  border: 1px solid #eaeaea;
+  display: flex;
+}
+.contactos img {
+  padding: 0.2rem;
+  height: 2rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.contactos {
+  display: flex;
+  flex-direction: column;
+}
+.caja-contacto {
+  border: 1px solid #eaeaea;
+  display: flex;
+  width: 200px;
+  justify-content: space-evenly;
+}
+.persona {
+  display: flex;
+  align-items: center;
+  font-size: 10px;
+}
+.caja-contacto2 {
+  border: 1px solid #eaeaea;
+  display: flex;
+  width: 200px;
+  padding-left: 2em;
+  justify-content: start;
+}
+.persona2 {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  font-size: 10px;
+}
+h2 {
+  padding: 0.3rem;
+  font-size: 18px;
+  font-weight: 400;
+}
+h3 {
+  font-size: 10px;
+  font-weight: 400;
+}
+p {
+  width: 300px;
+  font-size: 10px;
+  font-weight: 100;
+  text-align: center;
+}
+h6 {
+  color: grey;
+  font-weight: 300;
+}
+.iconos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: grey;
+  font-size: 13px;
+}
+.boton {
+  all: unset;
+  margin: 1em;
+  padding: 0.7em 2rem;
+  background-color: #a491d2;
+  color: white;
+  font-size: 10px;
+  font-weight: 300;
+}
+.seccion-principal {
+  background-color: #F7F7F7;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.seccion-principal img {
+  width: 100px;
+}
